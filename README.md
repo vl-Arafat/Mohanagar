@@ -1,4 +1,4 @@
-# Mohanagar 🇧🇩
+# Mohanagar
 
 ### AI-Powered Urban Intelligence for Bangladesh
 
